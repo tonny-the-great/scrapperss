@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Grant Deadline Scraper — Setup Guide
 
 ## Install
@@ -55,3 +56,7 @@ items = await page.query_selector_all("YOUR_NEW_SELECTOR")
 
 Also check the deadline extraction — if the site labels it differently
 (e.g., "Submission Date"), add that keyword to the `any(kw in line.lower() ...)` check.
+=======
+# scrappers
+A collection of different scrapers
+>>>>>>> f02882ba75ff4fb0874771eaa3cfd05f119aa253
